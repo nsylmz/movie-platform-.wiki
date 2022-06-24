@@ -90,7 +90,7 @@ If we use calculated fields, that will cause performance problems in big number 
 In this point, ElasticSearch comes into play and solve the problem. ElasticSearch has scoring mechanism (FunctionScoreQueryBuilder) which can add weights to document fields. Queries will be prepared programmatically on runtime with spring data. The weights will be set according to premium user rating config while query is prepared programmatically. If a premium user excludes a partner platform, the query will not include excluded platform rating fields while preparing programmatically. More details are explained in the “Elastic Search Database Design” picture.
 
 
-***
+
 
 # Architectural Design Diagram
 ![Architectural Design](https://github.com/nsylmz/movie-platform-/blob/main/Architectural%20Design.png)
