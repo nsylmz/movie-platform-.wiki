@@ -15,7 +15,7 @@
 -	Each platform has unique internal identifier which is long and incremental.
 -	C-movie application has last retrieved identifier from previous executed job and the last known identifier will be used while querying platform's Rest API bigger than last retrieved identifier.
 ## 4.	User role Assumptions
-	There will be 3 different roles in the system;
+There will be 3 different roles in the system
 -	**System Admin:** can be update movie data manually via admin panel
 -	**Guest:** can search and view movies
 -	**Premium user:** can filter platforms and can create new c-rating algorithm
@@ -89,3 +89,4 @@ If we use calculated fields, that will cause performance problems in big number 
 
 In this point, ElasticSearch comes into play and solve the problem. ElasticSearch has scoring mechanism (FunctionScoreQueryBuilder) which can add weights to document fields. Queries will be prepared programmatically on runtime with spring data. The weights will be set according to premium user rating config while query is prepared programmatically. If a premium user excludes a partner platform, the query will not include excluded platform rating fields while preparing programmatically. More details are explained in the “Elastic Search Database Design” picture.
 
+# Architectural Design Diagram
