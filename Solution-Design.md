@@ -57,10 +57,11 @@ _**Solution:**_ In our case study, each movie has reliable platform to determine
 *	If a platform highest voterCount than the others, will be assigned as reliable platform for the movie.
 *	While getting movie data from platforms on each time, we will re-check voterCount and re-determine the reliable platform.
 *	System admin can change manually reliable platform and can disable voterCount based automatic reliable platform logic.
+
 Third one is more straight forward and provides more quality data. Hence, voter count based calculation will be used for determining reliable platform. Here are the reasons:
-1.	There is initial state work
-2.	Ease to adapt to real world condition
-3.	More voter count means more people checked and reviewed the movie data. In other words, there is a less risk for containing incorrect information in the movie data.
+1. 	There is no initial state work
+2. 	Ease to adapt to real world conditions
+3. 	More voter count means more people checked and reviewed the movie data. In other words, there is a less risk for containing incorrect information in the movie data.
 
 ***
 
