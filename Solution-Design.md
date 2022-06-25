@@ -16,7 +16,7 @@
 -	C-movie application has last retrieved identifier from previous executed job and the last known identifier will be used while querying platform's Rest API bigger than last retrieved identifier.
 ## 4.	User role Assumptions
 There will be 3 different roles in the system
--	**System Admin:** can be update movie data manually via admin panel
+-	**System Admin:** can update movie data manually via admin panel
 -	**Guest:** can search and view movies
 -	**Premium user:** can filter platforms and can create new c-rating algorithm
 ## 5.	System Admin User Functionality Assumptions
